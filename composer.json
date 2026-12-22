@@ -1,0 +1,20 @@
+{
+    "name": "vendor/lw5_2",
+    "description": "Main project",
+    "type": "project",
+    "require": {
+        "php": ">=8.0",
+        "vendor/lw5_1": "*"
+    },
+    "repositories": [
+        {
+            "type": "path",
+            "url": "../Lw5_1"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "Lw5_2\\": "src/"
+        }
+    }
+}
